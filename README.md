@@ -1,2 +1,3 @@
-# chaveiro-alianca-197aa5
-Serviço de cópia de chaves em Vila Arens, Jundiaí - site oficial
+# Chaveiro aliança
+
+Site gerado com dados publicos do Google Maps. Layout: Comércio local.
